@@ -3,3 +3,4 @@
 
 
 ## Domain Model
+![](https://github.com/mohammad-saeid-nafar/TickTicket/blob/main/images/Domain_Model.jpeg)
