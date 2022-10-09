@@ -1,1 +1,2 @@
-Welcome to the TickTicket wiki!
+# **Welcome to the TickTicket Wiki!**
+## The project
