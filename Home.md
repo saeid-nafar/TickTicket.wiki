@@ -20,7 +20,7 @@ used.
 | Tamara Zard Aboujaoudeh | [tamarazard](https://github.com/tamarazard)                     |Computer Engineering | U3   |
 | Aly Mohamed             |                                                                 |Software Engineering | U3   |
 | Jed Lamari-Saysset      |                                                                 |                     |      |
-| Lakshmi Roy             | [lakshmir124] (https://github.com/lakshmir124)                  |Computer Engineering | U4   |
+| Lakshmi Roy             | [lakshmiroy](https://github.com/lakshmir124)                    |Computer Engineering | U4   |
 
 ## Domain Model
 ![](https://github.com/mohammad-saeid-nafar/TickTicket/blob/main/images/Domain_Model_Updated.jpeg)
