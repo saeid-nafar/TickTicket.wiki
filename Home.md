@@ -21,6 +21,7 @@ used.
 | Aly Mohamed             |                                                                 |Software Engineering | U3   |
 | Jed Lamari-Saysset      |                                                                 |                     |      |
 | Lakshmi Roy             | [lakshmiroy](https://github.com/lakshmir124)                    |Computer Engineering | U4   |
+| Abd-El-Aziz Zayed       | [AzizZayed](https://github.com/AzizZayed)                       |Software Engineering | U3   |
 
 ## Domain Model
 ![](https://github.com/mohammad-saeid-nafar/TickTicket/blob/main/images/Domain_Model_Updated.jpeg)
